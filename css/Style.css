@@ -1,0 +1,163 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e6dada;
+    transition: background-color 0.8s ease;
+}
+
+#cabecalho {
+    background-color: hsla(36, 12%, 41%, 0.37);
+    height: 120px;
+    width: 100%;
+    margin-top: -25px;
+}
+#cabecalho h1 {
+    color: black;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+img {
+    width: 30px;
+    height: 30px;
+}
+
+#tab1 {
+    margin-left: 40px;
+    width: 60%;
+}
+
+#tab2 {
+    margin: 20px;
+    width: 25%;
+    text-align: left;
+}
+
+#tab3 {
+    margin: 20px;
+    width: 35%;
+    border: 1px solid #000000;
+}
+
+.t2t3 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#Options {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+li {
+    display: inline-block;
+    list-style: none;
+    margin-right: 20px;
+    margin-left: 20px;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+li:hover {
+    transform: scale(1.1);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    transition: 0.4s;
+}
+
+a:hover {
+    color: lightslategray;
+}
+
+#igual {
+    text-align: center;
+    width: 45px;
+    height: auto;
+}
+
+#tab1 th, #tab2 th, #tab3 th {
+    font-weight: normal;
+}
+
+form {
+    width: 90px;
+    height: 30px;
+}
+
+select {
+    width: 120px;
+    height: 30px;
+}
+
+p {
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+#valor {
+    cursor: text;
+    transition: 0.2s;
+}
+
+input {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+input:hover{
+    transform: scale(1.1);
+}
+
+input:focus {  /*ativa-se ao clicar na caixa*/
+    border-color: #0000005f;      /* muda a cor da borda */
+    box-shadow: 0 0 8px #0000007a; /* brilho suave em volta */
+    outline: none;               /* remove o contorno padrão */
+}
+
+select:focus {
+    border-color: #0000005f;   
+    box-shadow: 0 0 8px #0000007a;
+    outline: none;             
+}
+
+select {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+select:hover{
+    transform: scale(1.1);
+}
+
+#seta {
+    cursor: pointer;  /* faz aparecer a mãozinha */
+    transition: 0.2s; /* animação opcional */
+}
+
+#seta:hover {
+    transform: scale(1.1); /* leve aumento ao passar o rato */
+}
+
+button {
+    cursor: pointer;
+    transition: 0.2s; 
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#limpar {
+    margin-left: 40px;
+    margin-top: 20px;
+    width: 80px;
+    height: 30px;
+    font-size: 15px;
+}

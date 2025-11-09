@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/Style.css">
+    <title>Conversão de temperaturas</title>
+</head>
+<body>
+    <div id="cabecalho">
+        <h1>Conversor de Temperaturas</h1>
+            <ul id="Options">
+                <li> <a href ="index.html">Conversor</a> </li>                
+                <li> <a href ="info.html">Sobre as unidades</a> </li>                                                    
+            </ul>
+        </div>
+    </div>
+
+    <p>Introduza um valor para uma temperatura numa determinada unidade (Celsius, Fahrenheit ou Kelvin) e clique no botão ou pressione a tecla Shift para verificar a conversão para a unidade pretendida.</p>
+
+    <div class="t1"> <!--Tabela de conversões de temperaturas-->
+        <br>
+        <table id="tab1">
+            <tr>
+            <th>
+                <form>
+                    <input type="text" id="valor" placeholder="Introduz valor">
+                </form>
+            </th>
+            <th>
+                <select id="unidade1"> <!--Definir unidade inicial-->
+                    <option value="Celsius">Celsius (°C)</option>
+                    <option value="Fahrenheit">Fahrenheit (°F)</option>
+                    <option value="Kelvin">Kelvin (K)</option>
+                </select>
+                
+            </th>
+            <th><a id="imagem" onclick="inverterUnidades()"><img src="img/setinha .png" alt="seta" id="seta"></a></th>
+            <th>
+                <select id="unidade2"> <!--Definir unidade pretendida-->
+                    <option value="Celsius">Celsius (°C)</option>
+                    <option value="Fahrenheit">Fahrenheit (°F)</option>
+                    <option value="Kelvin">Kelvin (K)</option>
+                </select>
+            </th>
+            
+            <th><button onclick="converter(); organizar(); cor()" id="igual">➡</button></th> <!--ao clicar converte unidade, coloca as várias unidades na tabela 2 e altera a cor do fundo do site-->
+            
+            <th>
+                <form><input id="resultado"></input></th></form>
+            </tr>
+        </table>    
+    <div>
+
+    <br><br>
+
+    <div class="t2t3">
+        <table id="tab2"> <!--O valor nas várias unidades-->
+            <tr>
+            <th>Celsius (°C)</th>
+            <th><input type="text" id="rescel"></th>
+            </tr>
+
+            <tr>
+            <th>Fahrenheit (°F)</th>
+            <th><input type="text" id="resfar"></th>
+            </tr>
+
+            <tr>
+            <th>Kelvin (K)</th>
+            <th><input type="text" id="reskel"></th>
+            </tr>
+        </table>
+
+        <table id="tab3"> <!--Temperatra de fusão e ebulição da água nas várias unidades (não se altera)-->
+            <tr style="background-color: hsla(36, 12%, 41%, 0.37); color: black;">
+            <th style="border: 1px solid";>Temperatura de ebulição da água<br></th>
+            <th style="border: 1px solid";>Temperatura de fusão da água<br></th>
+            </tr>
+
+            <tr>
+            <th style="border: 1px solid";>100 °C</th>
+            <th style="border: 1px solid";>0 °C</th>
+            </tr>
+
+            <tr>
+            <th style="border: 1px solid";>212 °F</th>
+            <th style="border: 1px solid";>32 °F</th>
+            </tr>
+
+            <tr>
+            <th style="border: 1px solid";>373,15 K</th>
+            <th style="border: 1px solid";>273,15 K</th>
+            </tr>
+        </table>
+    </div>
+
+    <div><button onclick="limpar()" id="limpar">Limpar</button></div>
+    
+    <script src='Script.js'></script>
+</body>
+</html>
